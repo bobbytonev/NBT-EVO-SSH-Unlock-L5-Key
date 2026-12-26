@@ -111,4 +111,12 @@ affiliated with BMW AG.
 
 ---
 
+## 🔜 Coming soon
+
+An upcoming patch will add:
+
+- 🧩 **Feature unlock** (feature enable / coding)
+- 🌍 **Region change**
+- 🔑 **FSC code generation**
+
 <sub>NBT Studio · concept · built for the NBT / NBT EVO community</sub>
