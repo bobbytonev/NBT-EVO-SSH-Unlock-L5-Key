@@ -5,8 +5,6 @@
   (No source code is uploaded - only READMEs, screenshots and the .exe in Releases.)
 -->
 
-[🇧🇬 Български](README.md) · **🇬🇧 English**
-
 # 🚗 NBT Studio
 
 **A dark, minimalist toolkit for BMW NBT / NBT EVO head units** — identification,
