@@ -4,6 +4,7 @@
   2) Upload NBTStudio.exe as a Release:  Releases → Draft a new release → attach the file.
   (No source code is uploaded - only READMEs, screenshots and the .exe in Releases.)
 -->
+📂 The source code will be published soon.
 
 # 🚗 NBT Studio
 
@@ -111,6 +112,14 @@ affiliated with BMW AG.
 
 ---
 
+## 📄 License
+
+Free for **personal use**. You may share only the original, unmodified file;
+**no modification, resale or commercial use**; no warranty.
+
+---
+
+
 ## 🔜 Coming soon
 
 An upcoming patch will add:
@@ -118,5 +127,7 @@ An upcoming patch will add:
 - 🧩 **Feature unlock** (feature enable / coding)
 - 🌍 **Region change**
 - 🔑 **FSC code generation**
+
+
 
 <sub>NBT Studio · concept · built for the NBT / NBT EVO community</sub>
