@@ -4,7 +4,6 @@
   2) Upload NBTStudio.exe as a Release:  Releases → Draft a new release → attach the file.
   (No source code is uploaded - only READMEs, screenshots and the .exe in Releases.)
 -->
-📂 The source code will be published soon.
 
 # 🚗 NBT Studio
 
@@ -26,10 +25,21 @@ one-click SSH unlock, an embedded terminal and diagnostics, all in a single `.ex
 
 - **F101 identification** — reads HWEL / CAFD / BTLD / SWFL / SWFK and shows the generation.
 - **One-click SSH unlock** — the full seed → security-response → open-SSH flow in one button.
-- **Embedded SSH terminal** — right inside the app, no PuTTY or external clients.
-- **HSFZ monitor** — live TX/RX frames, the unlock step-log, and a manual UDS sender.
+- **Embedded SSH terminal** — right inside the app, no PuTTY; you type the user + password.
 - **Recon** — read-only sweep of processes / mounts on the head unit (nothing is written).
-- **One login file** for every car (`nbt_login.txt`) and it **remembers the last IP**.
+- **Remembers the last IP** — shown immediately on start.
+
+---
+
+## 🔜 Coming soon
+
+An upcoming patch will add:
+
+- 🧩 **Feature unlock** (feature enable / coding)
+- 🌍 **Region change**
+- 🔑 **FSC code generation**
+
+> 📂 **The source code will be published soon.**
 
 ---
 
@@ -38,33 +48,25 @@ one-click SSH unlock, an embedded terminal and diagnostics, all in a single `.ex
 ### Embedded SSH terminal
 ![Terminal](images/02_terminal.png)
 
-### HSFZ monitor + unlock log
-![HSFZ Monitor](images/03_monitor.png)
-
 ### Recon (read-only)
-![Recon](images/04_recon.png)
+![Recon](images/03_recon.png)
 
 ### Settings
-![Settings](images/05_settings.png)
+![Settings](images/04_settings.png)
 
 ---
 
 ## ⬇️ Download & install
 
 1. Open **[Releases](https://github.com/bobbytonev/NBT-EVO-SSH-Unlock-L5-Key/releases)** and download `NBTStudio.exe`.
-2. Next to the `.exe`, create a file called **`nbt_login.txt`** with:
-   ```
-   user = root
-   password = your_password
-   ```
-   > One file for all cars — they share the same root login.
-   > A bare one-line file also works: that single line is taken as the password (user = `root`).
-3. Run **`NBTStudio.exe`**. No installation — it's a single file.
+2. Run **`NBTStudio.exe`**. No installation — it's a single file.
+3. In the **Terminal** tab, type the user (default `root`) and password, then press
+   **Connect**. Nothing is saved to disk.
 
 ### 🔑 Verify the download (SHA256)
 
 ```
-SHA256:  FE0D4879DE5E27FBAA12FF0FAB7415F3E83F1D53C1D3AD27A74C1CA860618A82
+SHA256:  4F89E200941BC72BDF33E49DAA27367A8DF69D3289D286F7728E12B72CE707AC
 ```
 
 Check after downloading:
@@ -81,7 +83,7 @@ The hash must match the one above. Optionally upload the file to
 1. Enter the head unit's **IP** (e.g. `192.168.1.63`) — the app remembers the last one.
 2. **Connect** — reads F101 and shows the generation + BTLD.
 3. **Unlock SSH** (on Overview) — runs the whole unlock flow; progress is shown live.
-4. **Terminal** — connects automatically and gives you a root shell on QNX.
+4. **Terminal** — type the user + password, press **Connect**, and you get a root shell on QNX.
 
 ---
 
@@ -116,18 +118,8 @@ affiliated with BMW AG.
 
 Free for **personal use**. You may share only the original, unmodified file;
 **no modification, resale or commercial use**; no warranty.
+See [LICENSE](LICENSE).
 
 ---
-
-
-## 🔜 Coming soon
-
-An upcoming patch will add:
-
-- 🧩 **Feature unlock** (feature enable / coding)
-- 🌍 **Region change**
-- 🔑 **FSC code generation**
-
-
 
 <sub>NBT Studio · concept · built for the NBT / NBT EVO community</sub>
